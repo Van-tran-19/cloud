@@ -1,0 +1,30 @@
+{
+  "phase": "2",
+  "environment": {
+    "colab": true
+  },
+  "attention": {
+    "naive_ms": 451.395,
+    "vectorized_ms": 12.0,
+    "speedup": 37.62
+  },
+  "threads": {
+    "1": 2229.977,
+    "2": 2008.293,
+    "4": 2125.72,
+    "8": 2100.541
+  },
+  "devices": {
+    "cpu_ms": 435822.4,
+    "gpu_ms": 13933.3
+  },
+  "training": {
+    "steps": 2000,
+    "final_loss": 1.4515,
+    "param_count": 4935680
+  },
+  "sample": "\nLientainst this be his and man\nbeaung so how decesess. Nay, 'In noise, more days\nus to recern on the neighing\npairs all-rehept.\n\nLEORSD:\nWe she miless be \nHow banishmonerway.\n\nMOPSA:\nPrince that, more",
+  "model": {
+    "gcs_url": "https://storage.googleapis.com/project-54f8e752-5266-4cfd-9ff-eurecomgpt/model.safetensors"
+  }
+}

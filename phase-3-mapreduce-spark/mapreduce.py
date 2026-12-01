@@ -75,4 +75,5 @@ def word_count(documents: list[tuple[int, str]]) -> dict[str, int]:
     against (``run_mr.py`` asserts the two agree) and what the unit tests use.
     """
     pairs = [pair for _, text in documents for pair in map_wc(text)]
-    return reduce_wc(shuffle(pairs))
+    return reduce_wc(shuffl 
+    e(pairs))

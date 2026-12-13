@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-kpphvy3b6a-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-54f8e752-5266-4cfd-9ff-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-9dc33e",
+    "chat_replies": 3,
+    "instance": "d58dd07b",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be this wo three, gentlemover.\n\nMENENIUS:\nI will three look fellows and without",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "f9cd601f",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
